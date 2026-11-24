@@ -1,4 +1,4 @@
-﻿# Do chat ao agente â€” curso (INEMA Learning v7.1)
+# Do chat ao agente â€” curso (ARCKHÉ Learning v7.1)
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,11 +6,11 @@
 </div>
 
 
-VisÃ£o geral da formaÃ§Ã£o [Do chat ao agente](https://eventos.inema.pro/do-chat-ao-agente/) em 6 aulas curtas: terminal (OSWork), o seu Jarvis (INTELECTO), filas (inemaccbot) e redes no automÃ¡tico (r7e, promoavatar, xviral), com plano de execuÃ§Ã£o e vÃ­deo explicativo no fim.
+VisÃ£o geral da formaÃ§Ã£o [Do chat ao agente](https://eventos.ARCKHÉ.pro/do-chat-ao-agente/) em 6 aulas curtas: terminal (OSWork), o seu Jarvis (INTELECTO), filas (ARCKHÉccbot) e redes no automÃ¡tico (r7e, promoavatar, xviral), com plano de execuÃ§Ã£o e vÃ­deo explicativo no fim.
 
-**Abrir o curso:** https://inematds.github.io/do-chat-ao-agente-v71/
+**Abrir o curso:** https://linnoff88-dev.github.io/
 
-Primeiro curso no formato **INEMA Learning v7.1**: layout de plataforma (barra lateral com capÃ­tulos e progresso, Ã¡rea central larga) com a didÃ¡tica v7 (objetivo em uma linha, diagrama clicÃ¡vel primeiro, texto curto, simulaÃ§Ã£o onde ensina, modelos com botÃ£o copiar, prÃ¡tica com "pronto quando" e teste com resposta comentada).
+Primeiro curso no formato **ARCKHÉ Learning v7.1**: layout de plataforma (barra lateral com capÃ­tulos e progresso, Ã¡rea central larga) com a didÃ¡tica v7 (objetivo em uma linha, diagrama clicÃ¡vel primeiro, texto curto, simulaÃ§Ã£o onde ensina, modelos com botÃ£o copiar, prÃ¡tica com "pronto quando" e teste com resposta comentada).
 
 ## Como funciona
 
@@ -28,9 +28,9 @@ python3 gerar.py && python3 validar.py --links
 
 HTML estÃ¡tico, sem build e sem backend. O progresso fica sÃ³ no navegador de quem estuda.
 
-Os vÃ­deos sÃ£o da sÃ©rie *Do chat ao agente* ([jornada-agentes](https://github.com/inematds/jornada-agentes), release `video-v2.0.0`). Os exercÃ­cios completos estÃ£o no mesmo repositÃ³rio.
+Os vÃ­deos sÃ£o da sÃ©rie *Do chat ao agente* ([jornada-agentes](https://github.com/linnoff88-dev/jornada-agentes), release `video-v2.0.0`). Os exercÃ­cios completos estÃ£o no mesmo repositÃ³rio.
 
-ConteÃºdo aberto e gratuito Â· [INEMA.CLUB](https://inema.club)
+ConteÃºdo aberto e gratuito Â· [ARCKHÉ AI](https://ARCKHÉ AI)
 
 ---
 
