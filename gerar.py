@@ -282,7 +282,7 @@ def cabeca(titulo, desc, prefixo, lang, canon, curso_id):
 <meta property="og:title" content="{attr(titulo)}"/>
 <meta property="og:description" content="{attr(desc)}"/>
 <meta property="og:image" content="{canon.split('/aulas/')[0].rstrip('/')}/assets/img/capa.jpg"/>
-<meta name="theme-color" content="#0c0c10"/>
+<meta name="theme-color" content="#0a0a14"/>
 <link rel="icon" href="{prefixo}assets/img/favicon.svg" type="image/svg+xml"/>
 <link rel="canonical" href="{canon}"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
