@@ -2,7 +2,7 @@
 
 # Do chat ao agente — curso (ARCKHÉ AI Learning v7.1)
 
-Visão geral da formação [Do chat ao agente](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v71/do-chat-ao-agente/) em 6 aulas curtas: terminal (OSWork), o seu Jarvis (INTELECTO), filas (arckheccbot) e redes no automático (r7e, promoavatar, xviral), com plano de execução e vídeo explicativo no fim.
+Visão geral da formação [Do chat ao agente](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v71/) em 6 aulas curtas: terminal (OSWork), o seu Jarvis (INTELECTO), filas (arckheccbot) e redes no automático (r7e, promoavatar, xviral), com plano de execução e vídeo explicativo no fim.
 
 **Abrir o curso:** https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v71/
 
@@ -24,6 +24,6 @@ python3 gerar.py && python3 validar.py --links
 
 HTML estático, sem build e sem backend. O progresso fica só no navegador de quem estuda.
 
-Os vídeos são da série *Do chat ao agente* ([jornada-agentes](https://github.com/linnoff88-dev/jornada-agentes), release `video-v2.0.0`). Os exercícios completos estão no mesmo repositório.
+Os vídeos são da série *Do chat ao agente* ([jornada-agentes](https://github.com/linnoff88-dev/arckhe-jornada-agentes), release `video-v2.0.0`). Os exercícios completos estão no mesmo repositório.
 
 Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v71)
